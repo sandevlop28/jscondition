@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABC College of Engineering</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <style>
+    :root { --ink:#102a43; --accent:#f2b134; --paper:#f6f8fb; --line:#d9e2ec; --muted:#52667a; }
+    html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+    body { font-family:'Source Sans 3', system-ui, sans-serif; font-size:1.075rem; color:var(--ink); }
+    h1, h2, h3, .navbar-brand { font-family:'Source Serif 4', Georgia, serif; font-weight:700; }
+    .navbar { background:#fff; border-bottom:1px solid var(--line); min-height:72px; }
+    .nav-link { font-weight:600; color:var(--ink); }
+    .nav-link:hover { text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:3px; text-underline-offset:6px; }
+    .hero { background:var(--ink); color:#fff; padding:5.5rem 0; }
+    .hero h1 { font-size:clamp(2.4rem, 5vw, 4rem); line-height:1.08; }
+    .hero p { color:#cbd8e6; max-width:34rem; }
+    .btn-accent { background:var(--accent); color:var(--ink); font-weight:600; border:0; }
+    .btn-accent:hover, .btn-accent:focus-visible { background:#ffc552; color:var(--ink); }
+    .notices { background:#fff; color:var(--ink); border-top:6px solid var(--accent); }
+    .notices a { display:block; padding:.85rem 0; border-top:1px solid var(--line); color:var(--ink); font-weight:600; text-decoration:none; }
+    .notices a:hover { text-decoration:underline; }
+    section.block { padding:4.5rem 0; }
+    .tinted { background:var(--paper); }
+    .event { display:grid; grid-template-columns:6rem 1fr auto; gap:1.5rem; align-items:center; padding:1.75rem 0; border-top:1px solid var(--line); }
+    .date { text-align:center; border-right:3px solid var(--accent); line-height:1.1; }
+    .date strong { display:block; font:700 2.5rem 'Source Serif 4', Georgia, serif; }
+    .course { border-top:3px solid var(--ink); padding-top:1rem; height:100%; }
+    .muted { color:var(--muted); }
+    footer { background:var(--ink); color:#cbd8e6; }
+    footer a { color:var(--accent); }
+    @media (max-width:640px) {
+      .event { grid-template-columns:4.5rem 1fr; gap:1rem; }
+      .event .btn { grid-column:2; justify-self:start; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+
+  <!-- 1. HEADER: Page-oda top part, scroll pannaalum mela nikkum -->
+  <header class="sticky-top">
+
+    <!-- 2. NAV: Main navigation menu -->
+    <nav class="navbar navbar-expand-md">
+      <div class="container">
+        <a class="navbar-brand fs-4" href="#">ABC College</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <div class="navbar-nav ms-auto gap-md-4">
+            <a class="nav-link" href="#events">Events</a>
+            <a class="nav-link" href="#courses">Courses</a>
+            <a class="nav-link" href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 3. MAIN: Page-oda mukkiyamaana content -->
+  <main>
+
+    <!-- Hero: Intro area (design-kaaga div) -->
+    <div class="hero">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-7">
+            <h1>ABC College of Engineering</h1>
+            <p class="fs-5 my-4">Learn by building. Our students turn classroom ideas into working projects through labs, clubs and hackathons.</p>
+            <a href="#courses" class="btn btn-accent btn-lg me-2 mb-2">Explore courses</a>
+            <a href="#events" class="btn btn-outline-light btn-lg mb-2">See events</a>
+          </div>
+
+          <!-- 4. ASIDE: Side-la irukkura extra info (quick links) -->
+          <aside class="col-lg-5">
+            <div class="notices p-4">
+              <h2 class="h4 mb-3">Student quick links</h2>
+              <a href="#">Semester exam timetable</a>
+              <a href="#">Coding Club registration</a>
+              <a href="#">Library digital access</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. SECTION: Events ellam ore group-a -->
+    <section id="events" class="block">
+      <div class="container">
+        <h2 class="mb-4">Upcoming campus events</h2>
+
+        <!-- 6. ARTICLE: Event 1 (thaniya purinjikka koodiya content) -->
+        <article class="event">
+          <!-- 7. TIME: Machine-kum puriyura date -->
+          <time class="date" datetime="2026-12-20"><strong>20</strong>Dec 2026</time>
+          <div>
+            <h3 class="h4">Tech Fest 2026</h3>
+            <p class="muted mb-0">Annual coding hackathon and web design competition, open to all 2nd-year students.</p>
+          </div>
+          <a href="#contact" class="btn btn-accent">Register now</a>
+        </article>
+
+        <!-- ARTICLE: Event 2 -->
+        <article class="event">
+          <time class="date" datetime="2026-12-28"><strong>28</strong>Dec 2026</time>
+          <div>
+            <h3 class="h4">AI and Web Development Workshop</h3>
+            <p class="muted mb-0">Hands-on session on building responsive websites with semantic HTML, CSS and Bootstrap.</p>
+          </div>
+          <a href="#contact" class="btn btn-outline-dark">Ask about it</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION: Courses group -->
+    <section id="courses" class="block tinted">
+      <div class="container">
+        <h2 class="mb-4">Courses</h2>
+        <div class="row g-4">
+          <!-- ARTICLE: Ovvoru course-um oru thani article -->
+          <div class="col-sm-6 col-lg-3"><article class="course"><h3 class="h5">Computer Science</h3><p class="muted">Programming, data structures, web and AI.</p></article></div>
+          <div class="col-sm-6 col-lg-3"><article class="course"><h3 class="h5">Electronics and Communication</h3><p class="muted">Circuits, embedded systems and networks.</p></article></div>
+          <div class="col-sm-6 col-lg-3"><article class="course"><h3 class="h5">Mechanical</h3><p class="muted">Design, manufacturing and thermal systems.</p></article></div>
+          <div class="col-sm-6 col-lg-3"><article class="course"><h3 class="h5">Civil</h3><p class="muted">Structures, surveying and construction.</p></article></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER: Page-oda keezh part -->
+  <footer id="contact" class="py-5">
+    <div class="container">
+      <h2 class="h4 text-white">Contact us</h2>
+      <!-- 9. ADDRESS: Contact details -->
+      <address>Email <a href="mailto:info@abccollege.edu">info@abccollege.edu</a></address>
+      <p class="small mb-0">&copy; 2026 ABC College of Engineering</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (mobile menu-kku) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
