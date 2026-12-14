@@ -195,9 +195,142 @@
 // console.log(`the amount is ${amount}`);
 
 
-function convert(){
-    let a =document.getElementById("textbtn")
+// function convert(){
+//     let a =document.getElementById("textbtn")
     
 
 
-}
+// }
+
+// let username = prompt("Enter your name", "santhosh");
+// console.log(username);
+
+// let age = prompt("enter your age ")
+// console.log(`my age is ${age}`)
+
+
+// function convert(){
+// input=Number(document.getElementById("input").value);
+// let cm =input*2
+// result=document.getElementById("result");
+// result.innerHTML=cm
+// }
+
+// function convertTemp() {
+//   let celsiusInput = Number(document.getElementById("celsiusInput").value);
+//   let fahrenheit = (celsiusInput * 9 / 5) + 32;
+//   let tempResult = document.getElementById("tempResult");
+//   tempResult.innerHTML = fahrenheit;
+// }
+
+// function contract(){
+// input=Number(document.getElementById("input").value);
+// let mag = input+Math.floor(Math.random() * 6);
+// result=document.getElementById("result");
+// result.innerHTML=mag;
+
+// }
+
+
+// let st="good choise yet"
+// let st2="good choise yet"
+
+// console.log(st+st2)
+
+// console.log(st.slice(1)); 
+
+// console.log(st2.replace("good","bad"))
+
+
+// let name = "santhosh";
+// let nov = name[Math.floor(Math.random() * name.length)];
+// console.log(nov);
+
+// ecma script --js implemante language ${}
+
+// let add=[1,23,24];
+// let add2=[4,5,6];
+// let jointarr = add.concat(add2);
+// console.log(jointarr)
+
+// let arr=[5,8,10,7,9,11];
+// arr.splice(0,5,7,9,11,17,19,111)
+
+// console.log(arr)
+
+// arr.unshift(0, 100);
+// console.log(arr);
+
+// arr.push(200);
+// console.log(arr);
+
+// let middle = Math.floor(arr.length / 2);
+
+// console.log(middle)
+
+
+
+// arr.splice(middle, 0, 999);
+
+// console.log(arr); 
+
+// function contract(){
+// input=document.getElementById("input").value; 
+// let max=input.length;
+// result=document.getElementById("result");
+//  result.innerHTML=max;
+
+// }
+// function contract() {
+//   let text = Number(document.getElementById("text").value);
+//   let max = text * 5;
+//   let result = document.getElementById("result");
+//   result.innerHTML = max;
+
+//   let text2 = document.getElementById("text2");
+
+//   if (text > 100) {
+//     text2.innerHTML = "5% increase";
+//   } else if (text > 50) {
+//     text2.innerHTML = "it is free discount";
+//   } else {
+//     text2.innerHTML = "pay full amount";
+//   }
+// }
+
+//  let button = document.getElementById("btn");
+
+//     button.addEventListener("click", showCity);
+
+//     function showCity() {
+//       let selectedPlace = document.getElementById("city").value;
+//       let result = document.getElementById("result");
+      
+//       result.innerHTML = selectedPlace;
+//     }
+
+// let a={
+//     username:`name`,
+//     usergmail:`@`,
+//     userpassword:`8888`,
+// }
+// console.log(a.usergmail)
+// a.usergmail=`@@`
+// console.log(a.usergmail)
+
+// a.usersimile=`😊`;
+// console.log(a.usersimile)
+
+// let gaming=[`ps5`,`xbox`,`pc`];
+// let price=gaming.map(gaming=>gaming+"$1500");
+// console.log(price); 
+
+
+
+
+
+
+
+
+
+
